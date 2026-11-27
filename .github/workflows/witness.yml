@@ -1,0 +1,11 @@
+name: Witness
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  witness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Harmless witness
+        run: printf 'witness\n'
